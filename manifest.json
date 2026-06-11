@@ -2,7 +2,7 @@
 {
   "name": "ไทยช่วยไทย 60/40",
   "short_name": "ไทยช่วยไทย",
-  "start_url": "index.html",
+  "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#f8fafc",
   "theme_color": "#1e3a8a",
